@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-11-20
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398747
 **Subject:** Consciousness Studies
@@ -184,4 +184,4 @@ The implications are radical. If we are nodes in a shared field, then isolation 
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Non-Local Consciousness and Attention*. TUOS Press. [https://doi.org/10.5281/zenodo.18398747](https://doi.org/10.5281/zenodo.18398747). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *Non-Local Consciousness and Attention*. TUOS Press. [https://doi.org/10.5281/zenodo.18398747](https://doi.org/10.5281/zenodo.18398747). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
